@@ -1,0 +1,3934 @@
+[
+  {
+    "id": "normal_0091",
+    "subject": "助教招聘面试安排",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0022",
+    "subject": "暑期社会实践动员会通知",
+    "body": "关于调整《计算机网络》实验课时间的通知：\n\n因实验室资源冲突，原定周四下午的实验课调整至周五下午同一时间，请同学们注意。\n\n计算机学院",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0147",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0070",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0091",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0122",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0012",
+    "subject": "第12周作业提交提醒（28号）",
+    "body": "各位同学，\n\nACM 程序设计社团将于本周六下午2点在主楼A301举行招新宣讲会，欢迎对算法竞赛感兴趣的同学前来参加。\n\nACM 社团",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0170",
+    "subject": "【系统升级】请点击链接完成邮箱账户验证",
+    "body": "尊敬的用户：\n\n校园邮箱系统将于近期升级，请确认您的账户信息以保留全部邮件数据。\n\nhttp://mail-update.campus-secure.xyz/confirm\n\n系统管理员",
+    "sender": "system@mail-update.xyz",
+    "has_attachment": true,
+    "urls": [
+      "http://mail-update.campus-secure.xyz/confirm"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0037",
+    "subject": "校园卡充值优惠活动（6号）",
+    "body": "学术讲座预告：\n\n主题：深度学习在自然语言处理中的前沿应用\n主讲人：张教授（北京大学）\n时间：周三下午3点\n地点：主楼报告厅\n欢迎参加！",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0181",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0140",
+    "subject": "助教招聘面试安排（30号）",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "ACM-club@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0050",
+    "subject": "ACM 社团招新公告",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0129",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": true,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0167",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0006",
+    "subject": "【系统消息】您的校园网账号存在异常登录",
+    "body": "系统检测到您的校园网账号在异地登录，请及时验证身份。\n\n验证地址：http://campus-auth.security-update.xyz/login\n\n网络中心",
+    "sender": "service@campus-secure.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "normal_0193",
+    "subject": "助教招聘面试安排（13号）",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0083",
+    "subject": "【系统消息】您的校园网账号存在异常登录",
+    "body": "系统检测到您的校园网账号在异地登录，请及时验证身份。\n\n验证地址：http://campus-auth.security-update.xyz/login\n\n网络中心",
+    "sender": "service@campus-secure.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "normal_0123",
+    "subject": "关于本学期课程调整的通知（10号）",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "ACM-club@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0062",
+    "subject": "暑期社会实践动员会通知",
+    "body": "关于调整《计算机网络》实验课时间的通知：\n\n因实验室资源冲突，原定周四下午的实验课调整至周五下午同一时间，请同学们注意。\n\n计算机学院",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0047",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0125",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0138",
+    "subject": "ACM 社团招新公告（24号）",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0051",
+    "subject": "第12周作业提交提醒",
+    "body": "各位同学，\n\nACM 程序设计社团将于本周六下午2点在主楼A301举行招新宣讲会，欢迎对算法竞赛感兴趣的同学前来参加。\n\nACM 社团",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0178",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0193",
+    "subject": "【教务系统】2025-2026学年成绩复核通知",
+    "body": "通知：\n\n2025-2026学年第一学期成绩复核结果已公布，请点击链接查看复核详情。\n\nhttp://jwch-review.xyz/score\n\n教务处",
+    "sender": "review@jwch-review.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-review.xyz/score"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0137",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0081",
+    "subject": "毕业论文答辩分组表（29号）",
+    "body": "大家好，\n\n校运会报名将于本周五截止，请各班级体育委员统计参赛名单并提交至学生会体育部。\n\n学生会体育部",
+    "sender": "ACM-club@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0188",
+    "subject": "关于本学期课程调整的通知（22号）",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0031",
+    "subject": "学术讲座：深度学习在NLP中的应用（5号）",
+    "body": "各位同学：\n\n暑期社会实践项目申报已开始，请有意参加的同学在6月10日前提交项目计划书。\n\n团委社会实践部",
+    "sender": "信息化中心@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0144",
+    "subject": "【教务系统】2025-2026学年成绩复核通知",
+    "body": "通知：\n\n2025-2026学年第一学期成绩复核结果已公布，请点击链接查看复核详情。\n\nhttp://jwch-review.xyz/score\n\n教务处",
+    "sender": "review@jwch-review.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-review.xyz/score"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0039",
+    "subject": "【系统升级】请点击链接完成邮箱账户验证",
+    "body": "尊敬的用户：\n\n校园邮箱系统将于近期升级，请确认您的账户信息以保留全部邮件数据。\n\nhttp://mail-update.campus-secure.xyz/confirm\n\n系统管理员",
+    "sender": "system@mail-update.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://mail-update.campus-secure.xyz/confirm"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0007",
+    "subject": "校运会报名截止提醒",
+    "body": "通知：\n\n校园卡充值优惠活动正在进行中，即日起至月底，通过校园APP充值满100元赠送5元。\n\n信息化中心",
+    "sender": "信息化中心@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0027",
+    "subject": "第12周作业提交提醒（18号）",
+    "body": "各位同学，\n\nACM 程序设计社团将于本周六下午2点在主楼A301举行招新宣讲会，欢迎对算法竞赛感兴趣的同学前来参加。\n\nACM 社团",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0180",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": true,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0153",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0180",
+    "subject": "助教招聘面试安排（21号）",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0116",
+    "subject": "助教招聘面试安排（17号）",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0122",
+    "subject": "暑期社会实践动员会通知（1号）",
+    "body": "关于调整《计算机网络》实验课时间的通知：\n\n因实验室资源冲突，原定周四下午的实验课调整至周五下午同一时间，请同学们注意。\n\n计算机学院",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0000",
+    "subject": "第12周作业提交提醒",
+    "body": "各位同学，\n\nACM 程序设计社团将于本周六下午2点在主楼A301举行招新宣讲会，欢迎对算法竞赛感兴趣的同学前来参加。\n\nACM 社团",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0169",
+    "subject": "第12周作业提交提醒",
+    "body": "各位同学，\n\nACM 程序设计社团将于本周六下午2点在主楼A301举行招新宣讲会，欢迎对算法竞赛感兴趣的同学前来参加。\n\nACM 社团",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0042",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0177",
+    "subject": "第12周作业提交提醒",
+    "body": "各位同学，\n\nACM 程序设计社团将于本周六下午2点在主楼A301举行招新宣讲会，欢迎对算法竞赛感兴趣的同学前来参加。\n\nACM 社团",
+    "sender": "ACM-club@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0102",
+    "subject": "毕业论文答辩分组表",
+    "body": "大家好，\n\n校运会报名将于本周五截止，请各班级体育委员统计参赛名单并提交至学生会体育部。\n\n学生会体育部",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0069",
+    "subject": "学术讲座：深度学习在NLP中的应用（20号）",
+    "body": "各位同学：\n\n暑期社会实践项目申报已开始，请有意参加的同学在6月10日前提交项目计划书。\n\n团委社会实践部",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0002",
+    "subject": "校运会报名截止提醒",
+    "body": "通知：\n\n校园卡充值优惠活动正在进行中，即日起至月底，通过校园APP充值满100元赠送5元。\n\n信息化中心",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0008",
+    "subject": "关于本学期课程调整的通知（18号）",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0195",
+    "subject": "校运会报名截止提醒（27号）",
+    "body": "通知：\n\n校园卡充值优惠活动正在进行中，即日起至月底，通过校园APP充值满100元赠送5元。\n\n信息化中心",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0121",
+    "subject": "【系统消息】您的校园网账号存在异常登录",
+    "body": "系统检测到您的校园网账号在异地登录，请及时验证身份。\n\n验证地址：http://campus-auth.security-update.xyz/login\n\n网络中心",
+    "sender": "service@campus-secure.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0104",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0095",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0016",
+    "subject": "【教务系统】2025-2026学年成绩复核通知",
+    "body": "通知：\n\n2025-2026学年第一学期成绩复核结果已公布，请点击链接查看复核详情。\n\nhttp://jwch-review.xyz/score\n\n教务处",
+    "sender": "review@jwch-review.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-review.xyz/score"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0107",
+    "subject": "第12周作业提交提醒",
+    "body": "各位同学，\n\nACM 程序设计社团将于本周六下午2点在主楼A301举行招新宣讲会，欢迎对算法竞赛感兴趣的同学前来参加。\n\nACM 社团",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0001",
+    "subject": "ACM 社团招新公告（22号）",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0055",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": false,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0079",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0120",
+    "subject": "【教务系统】2025-2026学年成绩复核通知",
+    "body": "通知：\n\n2025-2026学年第一学期成绩复核结果已公布，请点击链接查看复核详情。\n\nhttp://jwch-review.xyz/score\n\n教务处",
+    "sender": "review@jwch-review.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-review.xyz/score"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0118",
+    "subject": "【系统消息】您的校园网账号存在异常登录",
+    "body": "系统检测到您的校园网账号在异地登录，请及时验证身份。\n\n验证地址：http://campus-auth.security-update.xyz/login\n\n网络中心",
+    "sender": "service@campus-secure.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "normal_0076",
+    "subject": "ACM 社团招新公告（9号）",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "tushuguan@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0096",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0083",
+    "subject": "ACM 社团招新公告（1号）",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "tushuguan@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0183",
+    "subject": "ACM 社团招新公告（20号）",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0000",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": false,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0009",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0127",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": true,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0024",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0071",
+    "subject": "ACM 社团招新公告",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0137",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": false,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0011",
+    "subject": "第12周作业提交提醒",
+    "body": "各位同学，\n\nACM 程序设计社团将于本周六下午2点在主楼A301举行招新宣讲会，欢迎对算法竞赛感兴趣的同学前来参加。\n\nACM 社团",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0055",
+    "subject": "校园卡充值优惠活动",
+    "body": "学术讲座预告：\n\n主题：深度学习在自然语言处理中的前沿应用\n主讲人：张教授（北京大学）\n时间：周三下午3点\n地点：主楼报告厅\n欢迎参加！",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0045",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0065",
+    "subject": "助教招聘面试安排",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0105",
+    "subject": "图书馆周末开放时间变更（8号）",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0119",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0144",
+    "subject": "毕业论文答辩分组表",
+    "body": "大家好，\n\n校运会报名将于本周五截止，请各班级体育委员统计参赛名单并提交至学生会体育部。\n\n学生会体育部",
+    "sender": "信息化中心@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0001",
+    "subject": "【系统消息】您的校园网账号存在异常登录",
+    "body": "系统检测到您的校园网账号在异地登录，请及时验证身份。\n\n验证地址：http://campus-auth.security-update.xyz/login\n\n网络中心",
+    "sender": "service@campus-secure.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0126",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0011",
+    "subject": "【系统消息】您的校园网账号存在异常登录",
+    "body": "系统检测到您的校园网账号在异地登录，请及时验证身份。\n\n验证地址：http://campus-auth.security-update.xyz/login\n\n网络中心",
+    "sender": "service@campus-secure.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0123",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": false,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0184",
+    "subject": "校园卡充值优惠活动",
+    "body": "学术讲座预告：\n\n主题：深度学习在自然语言处理中的前沿应用\n主讲人：张教授（北京大学）\n时间：周三下午3点\n地点：主楼报告厅\n欢迎参加！",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0050",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0097",
+    "subject": "助教招聘面试安排（22号）",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "ACM-club@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0128",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0006",
+    "subject": "ACM 社团招新公告",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "信息化中心@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0155",
+    "subject": "图书馆周末开放时间变更（21号）",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0017",
+    "subject": "毕业论文答辩分组表（25号）",
+    "body": "大家好，\n\n校运会报名将于本周五截止，请各班级体育委员统计参赛名单并提交至学生会体育部。\n\n学生会体育部",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0063",
+    "subject": "【紧急通知】您的校园邮箱账户已被冻结，请立即验证",
+    "body": "亲爱的用户：\n\n系统检测到您的校园邮箱账户存在异常登录行为，为保障您的账户安全，请立即点击下方链接验证您的身份信息，否则您的邮箱将在24小时内被冻结。\n\n验证链接：http://campus-edu.verify-info.xyz/check\n\n信息化中心",
+    "sender": "info@campus-verify.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "normal_0136",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0172",
+    "subject": "暑期社会实践动员会通知（20号）",
+    "body": "关于调整《计算机网络》实验课时间的通知：\n\n因实验室资源冲突，原定周四下午的实验课调整至周五下午同一时间，请同学们注意。\n\n计算机学院",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0053",
+    "subject": "校园卡充值优惠活动",
+    "body": "学术讲座预告：\n\n主题：深度学习在自然语言处理中的前沿应用\n主讲人：张教授（北京大学）\n时间：周三下午3点\n地点：主楼报告厅\n欢迎参加！",
+    "sender": "ACM-club@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0067",
+    "subject": "学术讲座：深度学习在NLP中的应用",
+    "body": "各位同学：\n\n暑期社会实践项目申报已开始，请有意参加的同学在6月10日前提交项目计划书。\n\n团委社会实践部",
+    "sender": "信息化中心@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0150",
+    "subject": "【紧急通知】您的校园邮箱账户已被冻结，请立即验证",
+    "body": "亲爱的用户：\n\n系统检测到您的校园邮箱账户存在异常登录行为，为保障您的账户安全，请立即点击下方链接验证您的身份信息，否则您的邮箱将在24小时内被冻结。\n\n验证链接：http://campus-edu.verify-info.xyz/check\n\n信息化中心",
+    "sender": "info@campus-verify.xyz",
+    "has_attachment": true,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0159",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0109",
+    "subject": "关于本学期课程调整的通知（28号）",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0059",
+    "subject": "学术讲座：深度学习在NLP中的应用",
+    "body": "各位同学：\n\n暑期社会实践项目申报已开始，请有意参加的同学在6月10日前提交项目计划书。\n\n团委社会实践部",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0111",
+    "subject": "学术讲座：深度学习在NLP中的应用",
+    "body": "各位同学：\n\n暑期社会实践项目申报已开始，请有意参加的同学在6月10日前提交项目计划书。\n\n团委社会实践部",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0152",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0114",
+    "subject": "学术讲座：深度学习在NLP中的应用",
+    "body": "各位同学：\n\n暑期社会实践项目申报已开始，请有意参加的同学在6月10日前提交项目计划书。\n\n团委社会实践部",
+    "sender": "tushuguan@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0047",
+    "subject": "校运会报名截止提醒",
+    "body": "通知：\n\n校园卡充值优惠活动正在进行中，即日起至月底，通过校园APP充值满100元赠送5元。\n\n信息化中心",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0075",
+    "subject": "【系统升级】请点击链接完成邮箱账户验证",
+    "body": "尊敬的用户：\n\n校园邮箱系统将于近期升级，请确认您的账户信息以保留全部邮件数据。\n\nhttp://mail-update.campus-secure.xyz/confirm\n\n系统管理员",
+    "sender": "system@mail-update.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://mail-update.campus-secure.xyz/confirm"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0060",
+    "subject": "ACM 社团招新公告",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0126",
+    "subject": "关于本学期课程调整的通知",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "ACM-club@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0135",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0197",
+    "subject": "毕业论文答辩分组表（16号）",
+    "body": "大家好，\n\n校运会报名将于本周五截止，请各班级体育委员统计参赛名单并提交至学生会体育部。\n\n学生会体育部",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0068",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "tushuguan@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0029",
+    "subject": "关于本学期课程调整的通知（29号）",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0057",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0163",
+    "subject": "第12周作业提交提醒（10号）",
+    "body": "各位同学，\n\nACM 程序设计社团将于本周六下午2点在主楼A301举行招新宣讲会，欢迎对算法竞赛感兴趣的同学前来参加。\n\nACM 社团",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0191",
+    "subject": "校园卡充值优惠活动",
+    "body": "学术讲座预告：\n\n主题：深度学习在自然语言处理中的前沿应用\n主讲人：张教授（北京大学）\n时间：周三下午3点\n地点：主楼报告厅\n欢迎参加！",
+    "sender": "信息化中心@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0164",
+    "subject": "【系统消息】您的校园网账号存在异常登录",
+    "body": "系统检测到您的校园网账号在异地登录，请及时验证身份。\n\n验证地址：http://campus-auth.security-update.xyz/login\n\n网络中心",
+    "sender": "service@campus-secure.xyz",
+    "has_attachment": true,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0033",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0066",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0027",
+    "subject": "【系统升级】请点击链接完成邮箱账户验证",
+    "body": "尊敬的用户：\n\n校园邮箱系统将于近期升级，请确认您的账户信息以保留全部邮件数据。\n\nhttp://mail-update.campus-secure.xyz/confirm\n\n系统管理员",
+    "sender": "system@mail-update.xyz",
+    "has_attachment": true,
+    "urls": [
+      "http://mail-update.campus-secure.xyz/confirm"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0030",
+    "subject": "ACM 社团招新公告（4号）",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0119",
+    "subject": "ACM 社团招新公告",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "tushuguan@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0132",
+    "subject": "校运会报名截止提醒",
+    "body": "通知：\n\n校园卡充值优惠活动正在进行中，即日起至月底，通过校园APP充值满100元赠送5元。\n\n信息化中心",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0127",
+    "subject": "校园卡充值优惠活动（20号）",
+    "body": "学术讲座预告：\n\n主题：深度学习在自然语言处理中的前沿应用\n主讲人：张教授（北京大学）\n时间：周三下午3点\n地点：主楼报告厅\n欢迎参加！",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0078",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0005",
+    "subject": "关于本学期课程调整的通知（6号）",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "ACM-club@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0148",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0156",
+    "subject": "【紧急通知】您的校园邮箱账户已被冻结，请立即验证",
+    "body": "亲爱的用户：\n\n系统检测到您的校园邮箱账户存在异常登录行为，为保障您的账户安全，请立即点击下方链接验证您的身份信息，否则您的邮箱将在24小时内被冻结。\n\n验证链接：http://campus-edu.verify-info.xyz/check\n\n信息化中心",
+    "sender": "info@campus-verify.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0109",
+    "subject": "【教务系统】2025-2026学年成绩复核通知",
+    "body": "通知：\n\n2025-2026学年第一学期成绩复核结果已公布，请点击链接查看复核详情。\n\nhttp://jwch-review.xyz/score\n\n教务处",
+    "sender": "review@jwch-review.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-review.xyz/score"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0010",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0103",
+    "subject": "学术讲座：深度学习在NLP中的应用",
+    "body": "各位同学：\n\n暑期社会实践项目申报已开始，请有意参加的同学在6月10日前提交项目计划书。\n\n团委社会实践部",
+    "sender": "tushuguan@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0147",
+    "subject": "助教招聘面试安排（30号）",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0175",
+    "subject": "暑期社会实践动员会通知（4号）",
+    "body": "关于调整《计算机网络》实验课时间的通知：\n\n因实验室资源冲突，原定周四下午的实验课调整至周五下午同一时间，请同学们注意。\n\n计算机学院",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0067",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": false,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0106",
+    "subject": "关于本学期课程调整的通知",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0107",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0163",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0154",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0031",
+    "subject": "【紧急通知】您的校园邮箱账户已被冻结，请立即验证",
+    "body": "亲爱的用户：\n\n系统检测到您的校园邮箱账户存在异常登录行为，为保障您的账户安全，请立即点击下方链接验证您的身份信息，否则您的邮箱将在24小时内被冻结。\n\n验证链接：http://campus-edu.verify-info.xyz/check\n\n信息化中心",
+    "sender": "info@campus-verify.xyz",
+    "has_attachment": true,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "normal_0162",
+    "subject": "暑期社会实践动员会通知（17号）",
+    "body": "关于调整《计算机网络》实验课时间的通知：\n\n因实验室资源冲突，原定周四下午的实验课调整至周五下午同一时间，请同学们注意。\n\n计算机学院",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0187",
+    "subject": "关于本学期课程调整的通知",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0041",
+    "subject": "【教务系统】2025-2026学年成绩复核通知",
+    "body": "通知：\n\n2025-2026学年第一学期成绩复核结果已公布，请点击链接查看复核详情。\n\nhttp://jwch-review.xyz/score\n\n教务处",
+    "sender": "review@jwch-review.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-review.xyz/score"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0171",
+    "subject": "第12周作业提交提醒（4号）",
+    "body": "各位同学，\n\nACM 程序设计社团将于本周六下午2点在主楼A301举行招新宣讲会，欢迎对算法竞赛感兴趣的同学前来参加。\n\nACM 社团",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0004",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0165",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0073",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": false,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0036",
+    "subject": "【系统消息】您的校园网账号存在异常登录",
+    "body": "系统检测到您的校园网账号在异地登录，请及时验证身份。\n\n验证地址：http://campus-auth.security-update.xyz/login\n\n网络中心",
+    "sender": "service@campus-secure.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0081",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0190",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": true,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0057",
+    "subject": "关于本学期课程调整的通知（18号）",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0049",
+    "subject": "第12周作业提交提醒",
+    "body": "各位同学，\n\nACM 程序设计社团将于本周六下午2点在主楼A301举行招新宣讲会，欢迎对算法竞赛感兴趣的同学前来参加。\n\nACM 社团",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0092",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0008",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0160",
+    "subject": "【系统升级】请点击链接完成邮箱账户验证",
+    "body": "尊敬的用户：\n\n校园邮箱系统将于近期升级，请确认您的账户信息以保留全部邮件数据。\n\nhttp://mail-update.campus-secure.xyz/confirm\n\n系统管理员",
+    "sender": "system@mail-update.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://mail-update.campus-secure.xyz/confirm"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0185",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0175",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0150",
+    "subject": "图书馆周末开放时间变更（19号）",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0004",
+    "subject": "学术讲座：深度学习在NLP中的应用",
+    "body": "各位同学：\n\n暑期社会实践项目申报已开始，请有意参加的同学在6月10日前提交项目计划书。\n\n团委社会实践部",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0195",
+    "subject": "【系统升级】请点击链接完成邮箱账户验证",
+    "body": "尊敬的用户：\n\n校园邮箱系统将于近期升级，请确认您的账户信息以保留全部邮件数据。\n\nhttp://mail-update.campus-secure.xyz/confirm\n\n系统管理员",
+    "sender": "system@mail-update.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://mail-update.campus-secure.xyz/confirm"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0131",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0133",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0188",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": false,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0196",
+    "subject": "学术讲座：深度学习在NLP中的应用",
+    "body": "各位同学：\n\n暑期社会实践项目申报已开始，请有意参加的同学在6月10日前提交项目计划书。\n\n团委社会实践部",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0032",
+    "subject": "学术讲座：深度学习在NLP中的应用（30号）",
+    "body": "各位同学：\n\n暑期社会实践项目申报已开始，请有意参加的同学在6月10日前提交项目计划书。\n\n团委社会实践部",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0074",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": true,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0096",
+    "subject": "毕业论文答辩分组表（22号）",
+    "body": "大家好，\n\n校运会报名将于本周五截止，请各班级体育委员统计参赛名单并提交至学生会体育部。\n\n学生会体育部",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0143",
+    "subject": "暑期社会实践动员会通知（12号）",
+    "body": "关于调整《计算机网络》实验课时间的通知：\n\n因实验室资源冲突，原定周四下午的实验课调整至周五下午同一时间，请同学们注意。\n\n计算机学院",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0164",
+    "subject": "助教招聘面试安排",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0172",
+    "subject": "【教务系统】2025-2026学年成绩复核通知",
+    "body": "通知：\n\n2025-2026学年第一学期成绩复核结果已公布，请点击链接查看复核详情。\n\nhttp://jwch-review.xyz/score\n\n教务处",
+    "sender": "review@jwch-review.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-review.xyz/score"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0030",
+    "subject": "【系统消息】您的校园网账号存在异常登录",
+    "body": "系统检测到您的校园网账号在异地登录，请及时验证身份。\n\n验证地址：http://campus-auth.security-update.xyz/login\n\n网络中心",
+    "sender": "service@campus-secure.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "normal_0033",
+    "subject": "暑期社会实践动员会通知",
+    "body": "关于调整《计算机网络》实验课时间的通知：\n\n因实验室资源冲突，原定周四下午的实验课调整至周五下午同一时间，请同学们注意。\n\n计算机学院",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0100",
+    "subject": "助教招聘面试安排",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0044",
+    "subject": "【紧急通知】您的校园邮箱账户已被冻结，请立即验证",
+    "body": "亲爱的用户：\n\n系统检测到您的校园邮箱账户存在异常登录行为，为保障您的账户安全，请立即点击下方链接验证您的身份信息，否则您的邮箱将在24小时内被冻结。\n\n验证链接：http://campus-edu.verify-info.xyz/check\n\n信息化中心",
+    "sender": "info@campus-verify.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0187",
+    "subject": "【紧急通知】您的校园邮箱账户已被冻结，请立即验证",
+    "body": "亲爱的用户：\n\n系统检测到您的校园邮箱账户存在异常登录行为，为保障您的账户安全，请立即点击下方链接验证您的身份信息，否则您的邮箱将在24小时内被冻结。\n\n验证链接：http://campus-edu.verify-info.xyz/check\n\n信息化中心",
+    "sender": "info@campus-verify.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0166",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": false,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0149",
+    "subject": "图书馆周末开放时间变更（3号）",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0020",
+    "subject": "校运会报名截止提醒（21号）",
+    "body": "通知：\n\n校园卡充值优惠活动正在进行中，即日起至月底，通过校园APP充值满100元赠送5元。\n\n信息化中心",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0199",
+    "subject": "校园卡充值优惠活动（16号）",
+    "body": "学术讲座预告：\n\n主题：深度学习在自然语言处理中的前沿应用\n主讲人：张教授（北京大学）\n时间：周三下午3点\n地点：主楼报告厅\n欢迎参加！",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0038",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0015",
+    "subject": "【系统升级】请点击链接完成邮箱账户验证",
+    "body": "尊敬的用户：\n\n校园邮箱系统将于近期升级，请确认您的账户信息以保留全部邮件数据。\n\nhttp://mail-update.campus-secure.xyz/confirm\n\n系统管理员",
+    "sender": "system@mail-update.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://mail-update.campus-secure.xyz/confirm"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0168",
+    "subject": "ACM 社团招新公告（9号）",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0064",
+    "subject": "毕业论文答辩分组表",
+    "body": "大家好，\n\n校运会报名将于本周五截止，请各班级体育委员统计参赛名单并提交至学生会体育部。\n\n学生会体育部",
+    "sender": "ACM-club@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0190",
+    "subject": "ACM 社团招新公告（14号）",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0028",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0186",
+    "subject": "关于本学期课程调整的通知（24号）",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "信息化中心@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0142",
+    "subject": "助教招聘面试安排（20号）",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0024",
+    "subject": "关于本学期课程调整的通知（5号）",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "tushuguan@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0084",
+    "subject": "毕业论文答辩分组表（14号）",
+    "body": "大家好，\n\n校运会报名将于本周五截止，请各班级体育委员统计参赛名单并提交至学生会体育部。\n\n学生会体育部",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0016",
+    "subject": "助教招聘面试安排（21号）",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0085",
+    "subject": "第12周作业提交提醒",
+    "body": "各位同学，\n\nACM 程序设计社团将于本周六下午2点在主楼A301举行招新宣讲会，欢迎对算法竞赛感兴趣的同学前来参加。\n\nACM 社团",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0051",
+    "subject": "【紧急通知】您的校园邮箱账户已被冻结，请立即验证",
+    "body": "亲爱的用户：\n\n系统检测到您的校园邮箱账户存在异常登录行为，为保障您的账户安全，请立即点击下方链接验证您的身份信息，否则您的邮箱将在24小时内被冻结。\n\n验证链接：http://campus-edu.verify-info.xyz/check\n\n信息化中心",
+    "sender": "info@campus-verify.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0053",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0013",
+    "subject": "校园卡充值优惠活动（12号）",
+    "body": "学术讲座预告：\n\n主题：深度学习在自然语言处理中的前沿应用\n主讲人：张教授（北京大学）\n时间：周三下午3点\n地点：主楼报告厅\n欢迎参加！",
+    "sender": "tushuguan@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0153",
+    "subject": "暑期社会实践动员会通知（9号）",
+    "body": "关于调整《计算机网络》实验课时间的通知：\n\n因实验室资源冲突，原定周四下午的实验课调整至周五下午同一时间，请同学们注意。\n\n计算机学院",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0085",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": true,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0082",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0135",
+    "subject": "【紧急通知】您的校园邮箱账户已被冻结，请立即验证",
+    "body": "亲爱的用户：\n\n系统检测到您的校园邮箱账户存在异常登录行为，为保障您的账户安全，请立即点击下方链接验证您的身份信息，否则您的邮箱将在24小时内被冻结。\n\n验证链接：http://campus-edu.verify-info.xyz/check\n\n信息化中心",
+    "sender": "info@campus-verify.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0076",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": false,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0189",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0095",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0093",
+    "subject": "暑期社会实践动员会通知",
+    "body": "关于调整《计算机网络》实验课时间的通知：\n\n因实验室资源冲突，原定周四下午的实验课调整至周五下午同一时间，请同学们注意。\n\n计算机学院",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0088",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0156",
+    "subject": "关于本学期课程调整的通知",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0133",
+    "subject": "学术讲座：深度学习在NLP中的应用",
+    "body": "各位同学：\n\n暑期社会实践项目申报已开始，请有意参加的同学在6月10日前提交项目计划书。\n\n团委社会实践部",
+    "sender": "信息化中心@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0134",
+    "subject": "第12周作业提交提醒（21号）",
+    "body": "各位同学，\n\nACM 程序设计社团将于本周六下午2点在主楼A301举行招新宣讲会，欢迎对算法竞赛感兴趣的同学前来参加。\n\nACM 社团",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0198",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "tushuguan@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0140",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0117",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0063",
+    "subject": "暑期社会实践动员会通知（11号）",
+    "body": "关于调整《计算机网络》实验课时间的通知：\n\n因实验室资源冲突，原定周四下午的实验课调整至周五下午同一时间，请同学们注意。\n\n计算机学院",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0022",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0044",
+    "subject": "校园卡充值优惠活动",
+    "body": "学术讲座预告：\n\n主题：深度学习在自然语言处理中的前沿应用\n主讲人：张教授（北京大学）\n时间：周三下午3点\n地点：主楼报告厅\n欢迎参加！",
+    "sender": "tushuguan@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0097",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0077",
+    "subject": "【紧急通知】您的校园邮箱账户已被冻结，请立即验证",
+    "body": "亲爱的用户：\n\n系统检测到您的校园邮箱账户存在异常登录行为，为保障您的账户安全，请立即点击下方链接验证您的身份信息，否则您的邮箱将在24小时内被冻结。\n\n验证链接：http://campus-edu.verify-info.xyz/check\n\n信息化中心",
+    "sender": "info@campus-verify.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0114",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": true,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0182",
+    "subject": "ACM 社团招新公告（27号）",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "tushuguan@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0098",
+    "subject": "【系统消息】您的校园网账号存在异常登录",
+    "body": "系统检测到您的校园网账号在异地登录，请及时验证身份。\n\n验证地址：http://campus-auth.security-update.xyz/login\n\n网络中心",
+    "sender": "service@campus-secure.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0125",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0174",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0034",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": true,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0186",
+    "subject": "【系统升级】请点击链接完成邮箱账户验证",
+    "body": "尊敬的用户：\n\n校园邮箱系统将于近期升级，请确认您的账户信息以保留全部邮件数据。\n\nhttp://mail-update.campus-secure.xyz/confirm\n\n系统管理员",
+    "sender": "system@mail-update.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://mail-update.campus-secure.xyz/confirm"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0065",
+    "subject": "【教务系统】2025-2026学年成绩复核通知",
+    "body": "通知：\n\n2025-2026学年第一学期成绩复核结果已公布，请点击链接查看复核详情。\n\nhttp://jwch-review.xyz/score\n\n教务处",
+    "sender": "review@jwch-review.xyz",
+    "has_attachment": true,
+    "urls": [
+      "http://jwch-review.xyz/score"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0128",
+    "subject": "校运会报名截止提醒（22号）",
+    "body": "通知：\n\n校园卡充值优惠活动正在进行中，即日起至月底，通过校园APP充值满100元赠送5元。\n\n信息化中心",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0121",
+    "subject": "校运会报名截止提醒",
+    "body": "通知：\n\n校园卡充值优惠活动正在进行中，即日起至月底，通过校园APP充值满100元赠送5元。\n\n信息化中心",
+    "sender": "ACM-club@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0134",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": false,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0082",
+    "subject": "ACM 社团招新公告（8号）",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "tushuguan@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0048",
+    "subject": "第12周作业提交提醒",
+    "body": "各位同学，\n\nACM 程序设计社团将于本周六下午2点在主楼A301举行招新宣讲会，欢迎对算法竞赛感兴趣的同学前来参加。\n\nACM 社团",
+    "sender": "信息化中心@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0099",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0146",
+    "subject": "校园卡充值优惠活动（14号）",
+    "body": "学术讲座预告：\n\n主题：深度学习在自然语言处理中的前沿应用\n主讲人：张教授（北京大学）\n时间：周三下午3点\n地点：主楼报告厅\n欢迎参加！",
+    "sender": "tushuguan@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0101",
+    "subject": "【教务系统】2025-2026学年成绩复核通知",
+    "body": "通知：\n\n2025-2026学年第一学期成绩复核结果已公布，请点击链接查看复核详情。\n\nhttp://jwch-review.xyz/score\n\n教务处",
+    "sender": "review@jwch-review.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-review.xyz/score"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0042",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0100",
+    "subject": "【系统升级】请点击链接完成邮箱账户验证",
+    "body": "尊敬的用户：\n\n校园邮箱系统将于近期升级，请确认您的账户信息以保留全部邮件数据。\n\nhttp://mail-update.campus-secure.xyz/confirm\n\n系统管理员",
+    "sender": "system@mail-update.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://mail-update.campus-secure.xyz/confirm"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0176",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0087",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0141",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0146",
+    "subject": "【紧急通知】您的校园邮箱账户已被冻结，请立即验证",
+    "body": "亲爱的用户：\n\n系统检测到您的校园邮箱账户存在异常登录行为，为保障您的账户安全，请立即点击下方链接验证您的身份信息，否则您的邮箱将在24小时内被冻结。\n\n验证链接：http://campus-edu.verify-info.xyz/check\n\n信息化中心",
+    "sender": "info@campus-verify.xyz",
+    "has_attachment": true,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0043",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0098",
+    "subject": "助教招聘面试安排（7号）",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "ACM-club@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0046",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0152",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0142",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": true,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0143",
+    "subject": "【系统消息】您的校园网账号存在异常登录",
+    "body": "系统检测到您的校园网账号在异地登录，请及时验证身份。\n\n验证地址：http://campus-auth.security-update.xyz/login\n\n网络中心",
+    "sender": "service@campus-secure.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0018",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0021",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0060",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": true,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0019",
+    "subject": "暑期社会实践动员会通知（11号）",
+    "body": "关于调整《计算机网络》实验课时间的通知：\n\n因实验室资源冲突，原定周四下午的实验课调整至周五下午同一时间，请同学们注意。\n\n计算机学院",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0194",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0155",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0094",
+    "subject": "关于本学期课程调整的通知（26号）",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0158",
+    "subject": "【紧急通知】您的校园邮箱账户已被冻结，请立即验证",
+    "body": "亲爱的用户：\n\n系统检测到您的校园邮箱账户存在异常登录行为，为保障您的账户安全，请立即点击下方链接验证您的身份信息，否则您的邮箱将在24小时内被冻结。\n\n验证链接：http://campus-edu.verify-info.xyz/check\n\n信息化中心",
+    "sender": "info@campus-verify.xyz",
+    "has_attachment": true,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0112",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0115",
+    "subject": "校园卡充值优惠活动",
+    "body": "学术讲座预告：\n\n主题：深度学习在自然语言处理中的前沿应用\n主讲人：张教授（北京大学）\n时间：周三下午3点\n地点：主楼报告厅\n欢迎参加！",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0118",
+    "subject": "毕业论文答辩分组表",
+    "body": "大家好，\n\n校运会报名将于本周五截止，请各班级体育委员统计参赛名单并提交至学生会体育部。\n\n学生会体育部",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0168",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": false,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0018",
+    "subject": "关于本学期课程调整的通知（13号）",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0129",
+    "subject": "校运会报名截止提醒",
+    "body": "通知：\n\n校园卡充值优惠活动正在进行中，即日起至月底，通过校园APP充值满100元赠送5元。\n\n信息化中心",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0064",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0014",
+    "subject": "图书馆周末开放时间变更（23号）",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0151",
+    "subject": "毕业论文答辩分组表",
+    "body": "大家好，\n\n校运会报名将于本周五截止，请各班级体育委员统计参赛名单并提交至学生会体育部。\n\n学生会体育部",
+    "sender": "信息化中心@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0132",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": true,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0115",
+    "subject": "【紧急通知】您的校园邮箱账户已被冻结，请立即验证",
+    "body": "亲爱的用户：\n\n系统检测到您的校园邮箱账户存在异常登录行为，为保障您的账户安全，请立即点击下方链接验证您的身份信息，否则您的邮箱将在24小时内被冻结。\n\n验证链接：http://campus-edu.verify-info.xyz/check\n\n信息化中心",
+    "sender": "info@campus-verify.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0058",
+    "subject": "【系统升级】请点击链接完成邮箱账户验证",
+    "body": "尊敬的用户：\n\n校园邮箱系统将于近期升级，请确认您的账户信息以保留全部邮件数据。\n\nhttp://mail-update.campus-secure.xyz/confirm\n\n系统管理员",
+    "sender": "system@mail-update.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://mail-update.campus-secure.xyz/confirm"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0059",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0084",
+    "subject": "【紧急通知】您的校园邮箱账户已被冻结，请立即验证",
+    "body": "亲爱的用户：\n\n系统检测到您的校园邮箱账户存在异常登录行为，为保障您的账户安全，请立即点击下方链接验证您的身份信息，否则您的邮箱将在24小时内被冻结。\n\n验证链接：http://campus-edu.verify-info.xyz/check\n\n信息化中心",
+    "sender": "info@campus-verify.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0040",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0034",
+    "subject": "毕业论文答辩分组表（27号）",
+    "body": "大家好，\n\n校运会报名将于本周五截止，请各班级体育委员统计参赛名单并提交至学生会体育部。\n\n学生会体育部",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0025",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0077",
+    "subject": "学术讲座：深度学习在NLP中的应用（18号）",
+    "body": "各位同学：\n\n暑期社会实践项目申报已开始，请有意参加的同学在6月10日前提交项目计划书。\n\n团委社会实践部",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0161",
+    "subject": "ACM 社团招新公告",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0165",
+    "subject": "关于本学期课程调整的通知（18号）",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0029",
+    "subject": "【系统升级】请点击链接完成邮箱账户验证",
+    "body": "尊敬的用户：\n\n校园邮箱系统将于近期升级，请确认您的账户信息以保留全部邮件数据。\n\nhttp://mail-update.campus-secure.xyz/confirm\n\n系统管理员",
+    "sender": "system@mail-update.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://mail-update.campus-secure.xyz/confirm"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0037",
+    "subject": "【系统消息】您的校园网账号存在异常登录",
+    "body": "系统检测到您的校园网账号在异地登录，请及时验证身份。\n\n验证地址：http://campus-auth.security-update.xyz/login\n\n网络中心",
+    "sender": "service@campus-secure.xyz",
+    "has_attachment": true,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0052",
+    "subject": "【紧急通知】您的校园邮箱账户已被冻结，请立即验证",
+    "body": "亲爱的用户：\n\n系统检测到您的校园邮箱账户存在异常登录行为，为保障您的账户安全，请立即点击下方链接验证您的身份信息，否则您的邮箱将在24小时内被冻结。\n\n验证链接：http://campus-edu.verify-info.xyz/check\n\n信息化中心",
+    "sender": "info@campus-verify.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "normal_0090",
+    "subject": "关于本学期课程调整的通知",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0038",
+    "subject": "暑期社会实践动员会通知",
+    "body": "关于调整《计算机网络》实验课时间的通知：\n\n因实验室资源冲突，原定周四下午的实验课调整至周五下午同一时间，请同学们注意。\n\n计算机学院",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0078",
+    "subject": "ACM 社团招新公告（27号）",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "信息化中心@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0088",
+    "subject": "助教招聘面试安排（25号）",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0101",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0131",
+    "subject": "毕业论文答辩分组表（13号）",
+    "body": "大家好，\n\n校运会报名将于本周五截止，请各班级体育委员统计参赛名单并提交至学生会体育部。\n\n学生会体育部",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0074",
+    "subject": "助教招聘面试安排（28号）",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0052",
+    "subject": "学术讲座：深度学习在NLP中的应用（3号）",
+    "body": "各位同学：\n\n暑期社会实践项目申报已开始，请有意参加的同学在6月10日前提交项目计划书。\n\n团委社会实践部",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0120",
+    "subject": "第12周作业提交提醒",
+    "body": "各位同学，\n\nACM 程序设计社团将于本周六下午2点在主楼A301举行招新宣讲会，欢迎对算法竞赛感兴趣的同学前来参加。\n\nACM 社团",
+    "sender": "信息化中心@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0075",
+    "subject": "校运会报名截止提醒（2号）",
+    "body": "通知：\n\n校园卡充值优惠活动正在进行中，即日起至月底，通过校园APP充值满100元赠送5元。\n\n信息化中心",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0197",
+    "subject": "【教务系统】2025-2026学年成绩复核通知",
+    "body": "通知：\n\n2025-2026学年第一学期成绩复核结果已公布，请点击链接查看复核详情。\n\nhttp://jwch-review.xyz/score\n\n教务处",
+    "sender": "review@jwch-review.xyz",
+    "has_attachment": true,
+    "urls": [
+      "http://jwch-review.xyz/score"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0178",
+    "subject": "暑期社会实践动员会通知",
+    "body": "关于调整《计算机网络》实验课时间的通知：\n\n因实验室资源冲突，原定周四下午的实验课调整至周五下午同一时间，请同学们注意。\n\n计算机学院",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0099",
+    "subject": "校运会报名截止提醒（29号）",
+    "body": "通知：\n\n校园卡充值优惠活动正在进行中，即日起至月底，通过校园APP充值满100元赠送5元。\n\n信息化中心",
+    "sender": "tushuguan@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0080",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0183",
+    "subject": "【教务系统】2025-2026学年成绩复核通知",
+    "body": "通知：\n\n2025-2026学年第一学期成绩复核结果已公布，请点击链接查看复核详情。\n\nhttp://jwch-review.xyz/score\n\n教务处",
+    "sender": "review@jwch-review.xyz",
+    "has_attachment": true,
+    "urls": [
+      "http://jwch-review.xyz/score"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0102",
+    "subject": "【系统升级】请点击链接完成邮箱账户验证",
+    "body": "尊敬的用户：\n\n校园邮箱系统将于近期升级，请确认您的账户信息以保留全部邮件数据。\n\nhttp://mail-update.campus-secure.xyz/confirm\n\n系统管理员",
+    "sender": "system@mail-update.xyz",
+    "has_attachment": true,
+    "urls": [
+      "http://mail-update.campus-secure.xyz/confirm"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0061",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0157",
+    "subject": "【教务系统】2025-2026学年成绩复核通知",
+    "body": "通知：\n\n2025-2026学年第一学期成绩复核结果已公布，请点击链接查看复核详情。\n\nhttp://jwch-review.xyz/score\n\n教务处",
+    "sender": "review@jwch-review.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-review.xyz/score"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0086",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0170",
+    "subject": "关于本学期课程调整的通知",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0113",
+    "subject": "校园卡充值优惠活动（24号）",
+    "body": "学术讲座预告：\n\n主题：深度学习在自然语言处理中的前沿应用\n主讲人：张教授（北京大学）\n时间：周三下午3点\n地点：主楼报告厅\n欢迎参加！",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0198",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": true,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0199",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0139",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0040",
+    "subject": "学术讲座：深度学习在NLP中的应用",
+    "body": "各位同学：\n\n暑期社会实践项目申报已开始，请有意参加的同学在6月10日前提交项目计划书。\n\n团委社会实践部",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0068",
+    "subject": "【系统升级】请点击链接完成邮箱账户验证",
+    "body": "尊敬的用户：\n\n校园邮箱系统将于近期升级，请确认您的账户信息以保留全部邮件数据。\n\nhttp://mail-update.campus-secure.xyz/confirm\n\n系统管理员",
+    "sender": "system@mail-update.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://mail-update.campus-secure.xyz/confirm"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0191",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0108",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": false,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0124",
+    "subject": "校运会报名截止提醒（24号）",
+    "body": "通知：\n\n校园卡充值优惠活动正在进行中，即日起至月底，通过校园APP充值满100元赠送5元。\n\n信息化中心",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0054",
+    "subject": "ACM 社团招新公告",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "ACM-club@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0113",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0045",
+    "subject": "暑期社会实践动员会通知（8号）",
+    "body": "关于调整《计算机网络》实验课时间的通知：\n\n因实验室资源冲突，原定周四下午的实验课调整至周五下午同一时间，请同学们注意。\n\n计算机学院",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0185",
+    "subject": "助教招聘面试安排（16号）",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0111",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0087",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0173",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0010",
+    "subject": "暑期社会实践动员会通知（12号）",
+    "body": "关于调整《计算机网络》实验课时间的通知：\n\n因实验室资源冲突，原定周四下午的实验课调整至周五下午同一时间，请同学们注意。\n\n计算机学院",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0171",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0151",
+    "subject": "【系统升级】请点击链接完成邮箱账户验证",
+    "body": "尊敬的用户：\n\n校园邮箱系统将于近期升级，请确认您的账户信息以保留全部邮件数据。\n\nhttp://mail-update.campus-secure.xyz/confirm\n\n系统管理员",
+    "sender": "system@mail-update.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://mail-update.campus-secure.xyz/confirm"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0130",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": true,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0013",
+    "subject": "【系统消息】您的校园网账号存在异常登录",
+    "body": "系统检测到您的校园网账号在异地登录，请及时验证身份。\n\n验证地址：http://campus-auth.security-update.xyz/login\n\n网络中心",
+    "sender": "service@campus-secure.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0007",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0093",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0019",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": false,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0094",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0160",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0039",
+    "subject": "图书馆周末开放时间变更（13号）",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "信息化中心@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0035",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": true,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0009",
+    "subject": "校运会报名截止提醒",
+    "body": "通知：\n\n校园卡充值优惠活动正在进行中，即日起至月底，通过校园APP充值满100元赠送5元。\n\n信息化中心",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0023",
+    "subject": "【教务系统】2025-2026学年成绩复核通知",
+    "body": "通知：\n\n2025-2026学年第一学期成绩复核结果已公布，请点击链接查看复核详情。\n\nhttp://jwch-review.xyz/score\n\n教务处",
+    "sender": "review@jwch-review.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-review.xyz/score"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0021",
+    "subject": "ACM 社团招新公告",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0003",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0036",
+    "subject": "第12周作业提交提醒（18号）",
+    "body": "各位同学，\n\nACM 程序设计社团将于本周六下午2点在主楼A301举行招新宣讲会，欢迎对算法竞赛感兴趣的同学前来参加。\n\nACM 社团",
+    "sender": "tushuguan@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0181",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0086",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0056",
+    "subject": "【系统消息】您的校园网账号存在异常登录",
+    "body": "系统检测到您的校园网账号在异地登录，请及时验证身份。\n\n验证地址：http://campus-auth.security-update.xyz/login\n\n网络中心",
+    "sender": "service@campus-secure.xyz",
+    "has_attachment": true,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "normal_0117",
+    "subject": "助教招聘面试安排",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0072",
+    "subject": "【系统升级】请点击链接完成邮箱账户验证",
+    "body": "尊敬的用户：\n\n校园邮箱系统将于近期升级，请确认您的账户信息以保留全部邮件数据。\n\nhttp://mail-update.campus-secure.xyz/confirm\n\n系统管理员",
+    "sender": "system@mail-update.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://mail-update.campus-secure.xyz/confirm"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0194",
+    "subject": "第12周作业提交提醒",
+    "body": "各位同学，\n\nACM 程序设计社团将于本周六下午2点在主楼A301举行招新宣讲会，欢迎对算法竞赛感兴趣的同学前来参加。\n\nACM 社团",
+    "sender": "信息化中心@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0066",
+    "subject": "暑期社会实践动员会通知（4号）",
+    "body": "关于调整《计算机网络》实验课时间的通知：\n\n因实验室资源冲突，原定周四下午的实验课调整至周五下午同一时间，请同学们注意。\n\n计算机学院",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0089",
+    "subject": "学术讲座：深度学习在NLP中的应用",
+    "body": "各位同学：\n\n暑期社会实践项目申报已开始，请有意参加的同学在6月10日前提交项目计划书。\n\n团委社会实践部",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0149",
+    "subject": "【紧急通知】您的校园邮箱账户已被冻结，请立即验证",
+    "body": "亲爱的用户：\n\n系统检测到您的校园邮箱账户存在异常登录行为，为保障您的账户安全，请立即点击下方链接验证您的身份信息，否则您的邮箱将在24小时内被冻结。\n\n验证链接：http://campus-edu.verify-info.xyz/check\n\n信息化中心",
+    "sender": "info@campus-verify.xyz",
+    "has_attachment": true,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0054",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0192",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0061",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0167",
+    "subject": "关于本学期课程调整的通知（16号）",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0148",
+    "subject": "校园卡充值优惠活动",
+    "body": "学术讲座预告：\n\n主题：深度学习在自然语言处理中的前沿应用\n主讲人：张教授（北京大学）\n时间：周三下午3点\n地点：主楼报告厅\n欢迎参加！",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0130",
+    "subject": "助教招聘面试安排",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0070",
+    "subject": "学术讲座：深度学习在NLP中的应用",
+    "body": "各位同学：\n\n暑期社会实践项目申报已开始，请有意参加的同学在6月10日前提交项目计划书。\n\n团委社会实践部",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0108",
+    "subject": "校运会报名截止提醒",
+    "body": "通知：\n\n校园卡充值优惠活动正在进行中，即日起至月底，通过校园APP充值满100元赠送5元。\n\n信息化中心",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0154",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "ACM-club@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0104",
+    "subject": "助教招聘面试安排（21号）",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0196",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": false,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0028",
+    "subject": "毕业论文答辩分组表",
+    "body": "大家好，\n\n校运会报名将于本周五截止，请各班级体育委员统计参赛名单并提交至学生会体育部。\n\n学生会体育部",
+    "sender": "ACM-club@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0106",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": true,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0002",
+    "subject": "【紧急通知】您的校园邮箱账户已被冻结，请立即验证",
+    "body": "亲爱的用户：\n\n系统检测到您的校园邮箱账户存在异常登录行为，为保障您的账户安全，请立即点击下方链接验证您的身份信息，否则您的邮箱将在24小时内被冻结。\n\n验证链接：http://campus-edu.verify-info.xyz/check\n\n信息化中心",
+    "sender": "info@campus-verify.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "normal_0112",
+    "subject": "校园卡充值优惠活动（18号）",
+    "body": "学术讲座预告：\n\n主题：深度学习在自然语言处理中的前沿应用\n主讲人：张教授（北京大学）\n时间：周三下午3点\n地点：主楼报告厅\n欢迎参加！",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0023",
+    "subject": "图书馆周末开放时间变更（5号）",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0157",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0141",
+    "subject": "【系统消息】您的校园网账号存在异常登录",
+    "body": "系统检测到您的校园网账号在异地登录，请及时验证身份。\n\n验证地址：http://campus-auth.security-update.xyz/login\n\n网络中心",
+    "sender": "service@campus-secure.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0069",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0049",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0103",
+    "subject": "【教务系统】2025-2026学年成绩复核通知",
+    "body": "通知：\n\n2025-2026学年第一学期成绩复核结果已公布，请点击链接查看复核详情。\n\nhttp://jwch-review.xyz/score\n\n教务处",
+    "sender": "review@jwch-review.xyz",
+    "has_attachment": true,
+    "urls": [
+      "http://jwch-review.xyz/score"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0145",
+    "subject": "校运会报名截止提醒（4号）",
+    "body": "通知：\n\n校园卡充值优惠活动正在进行中，即日起至月底，通过校园APP充值满100元赠送5元。\n\n信息化中心",
+    "sender": "ACM-club@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0056",
+    "subject": "校园卡充值优惠活动",
+    "body": "学术讲座预告：\n\n主题：深度学习在自然语言处理中的前沿应用\n主讲人：张教授（北京大学）\n时间：周三下午3点\n地点：主楼报告厅\n欢迎参加！",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0020",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0176",
+    "subject": "助教招聘面试安排（6号）",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0058",
+    "subject": "关于本学期课程调整的通知",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0062",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0184",
+    "subject": "【教务系统】2025-2026学年成绩复核通知",
+    "body": "通知：\n\n2025-2026学年第一学期成绩复核结果已公布，请点击链接查看复核详情。\n\nhttp://jwch-review.xyz/score\n\n教务处",
+    "sender": "review@jwch-review.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-review.xyz/score"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0162",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": true,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0012",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": false,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0161",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0110",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": false,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0048",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0017",
+    "subject": "【紧急通知】您的校园邮箱账户已被冻结，请立即验证",
+    "body": "亲爱的用户：\n\n系统检测到您的校园邮箱账户存在异常登录行为，为保障您的账户安全，请立即点击下方链接验证您的身份信息，否则您的邮箱将在24小时内被冻结。\n\n验证链接：http://campus-edu.verify-info.xyz/check\n\n信息化中心",
+    "sender": "info@campus-verify.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "phish_0138",
+    "subject": "【教务系统】2025-2026学年成绩复核通知",
+    "body": "通知：\n\n2025-2026学年第一学期成绩复核结果已公布，请点击链接查看复核详情。\n\nhttp://jwch-review.xyz/score\n\n教务处",
+    "sender": "review@jwch-review.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-review.xyz/score"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0026",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0139",
+    "subject": "ACM 社团招新公告（4号）",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0041",
+    "subject": "毕业论文答辩分组表",
+    "body": "大家好，\n\n校运会报名将于本周五截止，请各班级体育委员统计参赛名单并提交至学生会体育部。\n\n学生会体育部",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0145",
+    "subject": "【系统消息】您的校园网账号存在异常登录",
+    "body": "系统检测到您的校园网账号在异地登录，请及时验证身份。\n\n验证地址：http://campus-auth.security-update.xyz/login\n\n网络中心",
+    "sender": "service@campus-secure.xyz",
+    "has_attachment": true,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "normal_0025",
+    "subject": "校运会报名截止提醒（13号）",
+    "body": "通知：\n\n校园卡充值优惠活动正在进行中，即日起至月底，通过校园APP充值满100元赠送5元。\n\n信息化中心",
+    "sender": "ACM-club@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0116",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": true,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0177",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0079",
+    "subject": "ACM 社团招新公告",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0026",
+    "subject": "校园卡充值优惠活动（18号）",
+    "body": "学术讲座预告：\n\n主题：深度学习在自然语言处理中的前沿应用\n主讲人：张教授（北京大学）\n时间：周三下午3点\n地点：主楼报告厅\n欢迎参加！",
+    "sender": "jiaowuchu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0043",
+    "subject": "关于本学期课程调整的通知（3号）",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0105",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0090",
+    "subject": "【教务系统】2025-2026学年成绩复核通知",
+    "body": "通知：\n\n2025-2026学年第一学期成绩复核结果已公布，请点击链接查看复核详情。\n\nhttp://jwch-review.xyz/score\n\n教务处",
+    "sender": "review@jwch-review.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-review.xyz/score"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0166",
+    "subject": "ACM 社团招新公告（25号）",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0169",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0159",
+    "subject": "校园卡充值优惠活动",
+    "body": "学术讲座预告：\n\n主题：深度学习在自然语言处理中的前沿应用\n主讲人：张教授（北京大学）\n时间：周三下午3点\n地点：主楼报告厅\n欢迎参加！",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0189",
+    "subject": "ACM 社团招新公告",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0080",
+    "subject": "关于本学期课程调整的通知（7号）",
+    "body": "各位同学好，\n\n本学期《数据结构》课程第12周作业已发布在教学平台上，请同学们在周五前完成提交。如有疑问，请与助教联系。\n\n教学办",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0174",
+    "subject": "暑期社会实践动员会通知（10号）",
+    "body": "关于调整《计算机网络》实验课时间的通知：\n\n因实验室资源冲突，原定周四下午的实验课调整至周五下午同一时间，请同学们注意。\n\n计算机学院",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0032",
+    "subject": "关于统一身份认证平台升级的通知",
+    "body": "【系统公告】\n\n统一身份认证平台已完成安全升级，请所有师生在5天内点击以下链接重新绑定您的账号。\n\nhttp://id-update.campus-info.top/bind\n\n信息中心",
+    "sender": "admin@id-update.info",
+    "has_attachment": false,
+    "urls": [
+      "http://id-update.campus-info.top/bind"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0014",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0192",
+    "subject": "第12周作业提交提醒（11号）",
+    "body": "各位同学，\n\nACM 程序设计社团将于本周六下午2点在主楼A301举行招新宣讲会，欢迎对算法竞赛感兴趣的同学前来参加。\n\nACM 社团",
+    "sender": "ACM-club@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0110",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0071",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": true,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0182",
+    "subject": "校领导关于疫情防控的紧急通知",
+    "body": "各位同学：\n\n接上级通知，当前疫情防控形势严峻，所有师生需在今日内点击链接填报个人健康信息。\n\nhttp://campus-health.top/checkin\n\n校疫情防控办公室",
+    "sender": "notice@campus-health.top",
+    "has_attachment": false,
+    "urls": [
+      "http://campus-health.top/checkin"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0046",
+    "subject": "图书馆周末开放时间变更",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "ACM-club@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0015",
+    "subject": "ACM 社团招新公告（8号）",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "tushuguan@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0124",
+    "subject": "【重要提醒】您的校园卡已被暂停使用",
+    "body": "【重要通知】\n\n您的校园卡因长期未使用已被暂停，请点击以下链接激活后正常使用。\n\nhttp://ecard-activate.xyz/campus\n\n信息化中心",
+    "sender": "support@ecard-activate.xyz",
+    "has_attachment": true,
+    "urls": [
+      "http://ecard-activate.xyz/campus"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0179",
+    "subject": "2026年国家助学金申请审核结果通知",
+    "body": "恭喜您！\n\n您的国家助学金申请已通过初审，请点击链接补充银行卡信息以便发放助学金。\n\nhttp://scholarship-grant.security-info.top/pay\n\n学生资助中心",
+    "sender": "grant@security-info.top",
+    "has_attachment": true,
+    "urls": [
+      "http://scholarship-grant.security-info.top/pay"
+    ],
+    "label": 1
+  },
+  {
+    "id": "normal_0072",
+    "subject": "ACM 社团招新公告",
+    "body": "通知：\n\n图书馆自下周一起，周末开放时间调整为 8:00-22:00，请同学们相互转告。\n\n图书馆办公室",
+    "sender": "计算机学院@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0035",
+    "subject": "图书馆周末开放时间变更（3号）",
+    "body": "各位同学：\n\n助教招聘工作已启动，请有意向的同学在本周三前将简历发送至助教邮箱，面试时间另行通知。\n\n计算机学院教学办",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "phish_0005",
+    "subject": "【教务处】关于2026年奖学金发放的通知",
+    "body": "各位同学：\n\n2026年度优秀学生奖学金评定工作已完成，请点击以下链接查看审核结果并填写收款账户信息。逾期未填写者视为自动放弃。\n\nhttp://jwch-check.scholarship-info.top/input\n\n教务处",
+    "sender": "noreply@scholarship-info.top",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch-check.scholarship-info.top/input"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0136",
+    "subject": "关于核对2026届毕业生信息的通知",
+    "body": "各位2026届毕业生：\n\n请点击链接核对您的毕业信息，如有误请在截止日期前完成修改。\n\nhttp://jwch.verify-info.xyz:8080/graduate\n\n学籍管理科",
+    "sender": "admin@verify-info.xyz",
+    "has_attachment": false,
+    "urls": [
+      "http://jwch.verify-info.xyz:8080/graduate"
+    ],
+    "label": 1
+  },
+  {
+    "id": "phish_0089",
+    "subject": "【系统消息】您的校园网账号存在异常登录",
+    "body": "系统检测到您的校园网账号在异地登录，请及时验证身份。\n\n验证地址：http://campus-auth.security-update.xyz/login\n\n网络中心",
+    "sender": "service@campus-secure.xyz",
+    "has_attachment": false,
+    "urls": [],
+    "label": 1
+  },
+  {
+    "id": "normal_0073",
+    "subject": "毕业论文答辩分组表",
+    "body": "大家好，\n\n校运会报名将于本周五截止，请各班级体育委员统计参赛名单并提交至学生会体育部。\n\n学生会体育部",
+    "sender": "tuanwei@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0092",
+    "subject": "毕业论文答辩分组表",
+    "body": "大家好，\n\n校运会报名将于本周五截止，请各班级体育委员统计参赛名单并提交至学生会体育部。\n\n学生会体育部",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0003",
+    "subject": "学术讲座：深度学习在NLP中的应用（18号）",
+    "body": "各位同学：\n\n暑期社会实践项目申报已开始，请有意参加的同学在6月10日前提交项目计划书。\n\n团委社会实践部",
+    "sender": "jiaoxueban@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0179",
+    "subject": "助教招聘面试安排（15号）",
+    "body": "各位毕业班同学：\n\n毕业论文答辩分组表已公布，请查看附件中的分组安排，并按时参加答辩。\n\n教务处",
+    "sender": "xueshenghui@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0173",
+    "subject": "校运会报名截止提醒",
+    "body": "通知：\n\n校园卡充值优惠活动正在进行中，即日起至月底，通过校园APP充值满100元赠送5元。\n\n信息化中心",
+    "sender": "jiaowu@campus.edu.cn",
+    "has_attachment": true,
+    "urls": [],
+    "label": 0
+  },
+  {
+    "id": "normal_0158",
+    "subject": "学术讲座：深度学习在NLP中的应用（14号）",
+    "body": "各位同学：\n\n暑期社会实践项目申报已开始，请有意参加的同学在6月10日前提交项目计划书。\n\n团委社会实践部",
+    "sender": "教务处@campus.edu.cn",
+    "has_attachment": false,
+    "urls": [],
+    "label": 0
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "model_comparison": {
+    "NaiveBayes": {
+      "test_accuracy": 0.975,
+      "test_precision": 0.9523809523809523,
+      "test_recall": 1.0,
+      "test_f1": 0.975609756097561,
+      "cv_accuracy": 0.9875,
+      "cv_precision": 0.9764705882352942,
+      "cv_recall": 1.0,
+      "cv_f1": 0.9878787878787879
+    },
+    "LogisticRegression": {
+      "test_accuracy": 1.0,
+      "test_precision": 1.0,
+      "test_recall": 1.0,
+      "test_f1": 1.0,
+      "cv_accuracy": 1.0,
+      "cv_precision": 1.0,
+      "cv_recall": 1.0,
+      "cv_f1": 1.0
+    }
+  },
+  "best_model": "LogisticRegression",
+  "best_f1": 1.0
+}
